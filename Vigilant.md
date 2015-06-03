@@ -21,7 +21,6 @@ your application avoids any additional setup.
 Installing the client-daemon and bindings for your language allows you to import and instantiate the daemon in a single line of code.
 Subsequent applications can then attach to the same daemon and each send alerts/triggers/logs/metrics to your dashboard in real-time.
 
-Reference-style: 
 ![alt text][arch]
 
 [arch]: vigilant-overview.png "Overview"
